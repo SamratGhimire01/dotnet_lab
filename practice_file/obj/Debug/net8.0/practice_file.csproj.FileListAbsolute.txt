@@ -1,0 +1,14 @@
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/practice_file/obj/Debug/net8.0/practice_file.GeneratedMSBuildEditorConfig.editorconfig
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/practice_file/obj/Debug/net8.0/practice_file.AssemblyInfoInputs.cache
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/practice_file/obj/Debug/net8.0/practice_file.AssemblyInfo.cs
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/practice_file/obj/Debug/net8.0/practice_file.csproj.CoreCompileInputs.cache
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/practice_file/bin/Debug/net8.0/practice_file
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/practice_file/bin/Debug/net8.0/practice_file.deps.json
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/practice_file/bin/Debug/net8.0/practice_file.runtimeconfig.json
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/practice_file/bin/Debug/net8.0/practice_file.dll
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/practice_file/bin/Debug/net8.0/practice_file.pdb
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/practice_file/obj/Debug/net8.0/practice_file.dll
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/practice_file/obj/Debug/net8.0/refint/practice_file.dll
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/practice_file/obj/Debug/net8.0/practice_file.pdb
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/practice_file/obj/Debug/net8.0/practice_file.genruntimeconfig.cache
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/practice_file/obj/Debug/net8.0/ref/practice_file.dll

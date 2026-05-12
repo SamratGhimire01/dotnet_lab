@@ -1,0 +1,14 @@
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/lab1/bin/Debug/net8.0/lab1
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/lab1/bin/Debug/net8.0/lab1.deps.json
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/lab1/bin/Debug/net8.0/lab1.runtimeconfig.json
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/lab1/bin/Debug/net8.0/lab1.dll
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/lab1/bin/Debug/net8.0/lab1.pdb
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/lab1/obj/Debug/net8.0/lab1.GeneratedMSBuildEditorConfig.editorconfig
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/lab1/obj/Debug/net8.0/lab1.AssemblyInfoInputs.cache
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/lab1/obj/Debug/net8.0/lab1.AssemblyInfo.cs
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/lab1/obj/Debug/net8.0/lab1.csproj.CoreCompileInputs.cache
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/lab1/obj/Debug/net8.0/lab1.dll
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/lab1/obj/Debug/net8.0/refint/lab1.dll
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/lab1/obj/Debug/net8.0/lab1.pdb
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/lab1/obj/Debug/net8.0/lab1.genruntimeconfig.cache
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/lab1/obj/Debug/net8.0/ref/lab1.dll

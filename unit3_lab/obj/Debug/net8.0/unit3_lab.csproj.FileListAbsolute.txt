@@ -1,0 +1,14 @@
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit3_lab/obj/Debug/net8.0/unit3_lab.GeneratedMSBuildEditorConfig.editorconfig
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit3_lab/obj/Debug/net8.0/unit3_lab.AssemblyInfoInputs.cache
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit3_lab/obj/Debug/net8.0/unit3_lab.AssemblyInfo.cs
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit3_lab/obj/Debug/net8.0/unit3_lab.csproj.CoreCompileInputs.cache
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit3_lab/bin/Debug/net8.0/unit3_lab
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit3_lab/bin/Debug/net8.0/unit3_lab.deps.json
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit3_lab/bin/Debug/net8.0/unit3_lab.runtimeconfig.json
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit3_lab/bin/Debug/net8.0/unit3_lab.dll
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit3_lab/bin/Debug/net8.0/unit3_lab.pdb
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit3_lab/obj/Debug/net8.0/unit3_lab.dll
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit3_lab/obj/Debug/net8.0/refint/unit3_lab.dll
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit3_lab/obj/Debug/net8.0/unit3_lab.pdb
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit3_lab/obj/Debug/net8.0/unit3_lab.genruntimeconfig.cache
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit3_lab/obj/Debug/net8.0/ref/unit3_lab.dll
