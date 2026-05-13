@@ -12,3 +12,4 @@
 /media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit_4/obj/Debug/net8.0/unit_4.pdb
 /media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit_4/obj/Debug/net8.0/unit_4.genruntimeconfig.cache
 /media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit_4/obj/Debug/net8.0/ref/unit_4.dll
+/media/samrat01/WD_BLACK/M_Documents/BCA_SEM5_ALL_QUES/Dot_net/LAB/unit_4/obj/Debug/net8.0/unit_4.sourcelink.json
