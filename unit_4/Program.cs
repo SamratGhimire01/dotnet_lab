@@ -1,11 +1,13 @@
 ﻿using System;
+using System.Globalization;
+using Microsoft.VisualBasic;
 
 // class delegate_demo
 // {
 //     // Custom delegates
 //     public delegate void MyDelegate(string message);
 //     public delegate void MyMulticastDelegate(string message);
-    
+
 //     // Generic delegate (Internal)
 //     public delegate T Operation<T>(T a, T b);
 
@@ -15,7 +17,7 @@
 //         Func<int, int, int> add = (a, b) => a + b;
 //         Console.WriteLine("Func: " + add(4, 5));
 //     }
-    
+
 //     // Action: returns void
 //     public void action_dele()
 //     {
@@ -72,34 +74,81 @@
 
 
 // Event Handling 
-public delegate void Notify(string message);
-class Process
-{
-    public event Notify ProcessCompleted;
-    public void StartProcess()
-    {
-        Console.WriteLine("Process Started...");
-        // Simulate some work
-        OnProcessCompleted("Process Completed Successfully!");
-    }
+// public delegate void Notify(string message);
+// class Process
+// {
+//     public event Notify ProcessCompleted;
+//     public void StartProcess()
+//     {
+//         Console.WriteLine("Process Started...");
+//         // Simulate some work
+//         OnProcessCompleted("Process Completed Successfully!");
+//     }
 
-    protected void OnProcessCompleted(string message)
+//     protected void OnProcessCompleted(string message)
+//     {
+//         ProcessCompleted?.Invoke(message);
+//     }
+// }
+
+// class Program
+// {
+//     public static void Message(string message)
+//     {
+//         Console.WriteLine(message);
+//     }
+
+//     static void Main()
+//     {
+//         Process p = new Process();
+//         p.ProcessCompleted += Message;
+//         p.StartProcess();
+//     }
+// }
+
+
+
+//LINO
+using System.Linq;
+class lino_l
+{
+    public void linoo()
     {
-        ProcessCompleted?.Invoke(message);
+        int[] nums = {1,2,3,4,5,6};
+        var events = nums.Where(n=> n%2 == 0);
+
+        foreach (var item in events)
+        {
+            Console.WriteLine(item);
+        }
+        var even = nums.OrderByDescending(n=> n>0);
+        Console.WriteLine("--------------------Order BY--------------------------");
+        foreach (var item in even)
+        {
+            Console.WriteLine(item);
+        }
+
+        Console.WriteLine("---------------------Group By-------------------------");
+        var grouped = nums.GroupBy(n=> n%2 ==0);
+
+        foreach (var g in grouped)
+        {
+            Console.WriteLine(g.Key? "Even":"Odd");
+            foreach (var n in g)
+            {
+                Console.WriteLine(n);
+            }
+        }
+
+
     }
 }
 
 class Program
 {
-    public static void Message(string message)
-    {
-        Console.WriteLine(message);
-    }
-
     static void Main()
     {
-        Process p = new Process();
-        p.ProcessCompleted += Message;
-        p.StartProcess();
+        lino_l l = new lino_l();
+        l.linoo();
     }
 }
